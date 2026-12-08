@@ -1,4 +1,4 @@
-# Exclude PyInstaller build artifacts from GitHub language statistics
-IDconvert/build/** linguist-generated=true
-IDconvert/dist/** linguist-generated=true
-*.toc linguist-generated=true
+# Exclude PyInstaller build artifacts from GitHub Linguist language statistics
+IDconvert/build/** linguist-vendored
+IDconvert/dist/** linguist-vendored
+*.toc linguist-vendored
